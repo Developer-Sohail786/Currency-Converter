@@ -1,6 +1,7 @@
 * {
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
   font-family: "Poppins", sans-serif;
 }
 
@@ -10,8 +11,10 @@ body {
   align-items: center;
   min-height: 100vh;
   background-color: #f4e4ba;
-  font-family: "Poppins", sans-serif;
   background-image: url(https://img.freepik.com/premium-vector/seamless-background-with-hand-drawn-currency-signs_201250-219.jpg?semt=ais_hybrid&w=740&q=80);
+  background-size: cover;
+  background-position: center;
+  overflow-x: hidden;
 }
 
 .container {
@@ -19,6 +22,7 @@ body {
   padding: 2rem;
   min-height: 45vh;
   min-width: 40vh;
+  max-width: 95vw;
   border-radius: 1rem;
 }
 
@@ -40,7 +44,7 @@ form input {
   height: 2rem;
   font-size: 1rem;
   padding-left: 0.5rem;
-  background-color: #d9cfb7;;
+  background-color: #d9cfb7;
 }
 
 .dropdown {
@@ -48,6 +52,8 @@ form input {
   justify-content: space-between;
   align-items: center;
   margin-top: 1rem;
+  flex-wrap: wrap;
+  gap: 10px;
 }
 
 .select-container img {
@@ -102,3 +108,32 @@ form button {
   font-size: 1.35rem;
   font-weight: 500;
 }
+
+/* SAFE RESPONSIVE PATCHES */
+
+@media (max-width: 768px) {
+
+  .container {
+    min-width: 60vw;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .container {
+    min-width: 90vw;
+  }
+
+  .dropdown {
+    justify-content: center;
+  }
+
+  .right,
+  .left,
+  .move-right {
+    position: static;
+  }
+
+}
+
